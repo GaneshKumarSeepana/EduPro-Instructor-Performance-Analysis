@@ -15,9 +15,6 @@
 🔗 **Streamlit Dashboard:**  
 https://edupro-instructor-performance-analysis-mw24cvjb7g7nixgh9hgkem.streamlit.app/
 
-🔗 **GitHub Repository:**  
-https://github.com/GaneshKumarSeepana/EduPro-Instructor-Performance-Analysis
-
 ---
 
 ## 📌 Project Overview
